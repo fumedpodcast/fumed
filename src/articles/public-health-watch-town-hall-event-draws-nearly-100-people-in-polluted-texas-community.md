@@ -188,6 +188,7 @@ originObject:
     newspack_sponsor_native_category_display: inherit
     newspack_sponsor_underwriter_style: inherit
     newspack_sponsor_underwriter_placement: inherit
+    jetpack_seo_llms_txt_always_include: false
     everlit_article_id: ''
     everlit_hide_embed: false
     everlit_embed_size: ''
