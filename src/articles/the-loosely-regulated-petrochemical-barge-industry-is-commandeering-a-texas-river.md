@@ -406,7 +406,7 @@ originTagObject:
   taxonomy: post_tag
   meta: []
   yoast_head: >-
-    <!-- This site is optimized with the Yoast SEO plugin v29.0 -
+    <!-- This site is optimized with the Yoast SEO plugin v29.1 -
     https://yoast.com/product/yoast-seo-wordpress/ -->
 
     <title>Fumedpage Archives - Public Health Watch</title>
