@@ -67,6 +67,8 @@ originObject:
     _everlit_content_hash: ''
     _everlit_metadata_hash: ''
     _everlit_embed_html: ''
+    newspack_content_restriction_is_exempt: false
+    newspack_content_gate_age_override: []
     _newspack_byline_active: false
     _newspack_byline: ''
     newspack_hide_updated_date: false
